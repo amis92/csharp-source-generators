@@ -31,6 +31,7 @@ Add GitHub topic [`csharp-sourcegenerator`](https://github.com/topics/csharp-sou
 <details open>
  <summary>Categories</summary>
 
+- [AI / Code Analysis](#ai--code-analysis)
 - [Dependency Injection (IoC Container)](#dependency-injection-ioc-container)
 - [Console / CLI](#console--cli)
 - [Mappers](#mappers)
@@ -73,6 +74,10 @@ Add GitHub topic [`csharp-sourcegenerator`](https://github.com/topics/csharp-sou
   Sorted alphabetically in each category. Template for entries:
 - [REPO](https://github.com/REPO) - ![stars](https://img.shields.io/github/stars/REPO?style=flat-square&cacheSeconds=604800) ![last commit](https://img.shields.io/github/last-commit/REPO?style=flat-square&cacheSeconds=86400)
 -->
+
+### AI / Code Analysis
+
+- [AI.Assist](https://github.com/DevTeam/AI.Assist) - ![stars](https://img.shields.io/github/stars/DevTeam/AI.Assist?style=flat-square&cacheSeconds=604800) ![last commit](https://img.shields.io/github/last-commit/DevTeam/AI.Assist?style=flat-square&cacheSeconds=86400) Compile-time code map for AI agents: an incremental source generator and MSBuild task write signatures, spans, dependency edges and file cards of a project to `obj/ai/` in a stable NDJSON format.
 
 ### Dependency Injection (IoC Container)
 
